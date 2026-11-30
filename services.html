@@ -83,7 +83,7 @@ h2{font-size:clamp(2rem,3.6vw,3.2rem)}
 .nav.on .nav-in{height:64px}
 .logo{display:flex;align-items:center;gap:11px;font-family:var(--dis);font-weight:700;font-size:1.04rem;letter-spacing:-.02em;white-space:nowrap}
 .logo img{width:32px;height:32px;border-radius:50%}
-.nl{display:flex;gap:34px;list-style:none;font-size:.9rem;color:var(--ink2)}
+.nl{display:flex;gap:clamp(18px,2.2vw,32px);list-style:none;font-size:.9rem;color:var(--ink2)}
 .nl a{position:relative;padding:6px 0;transition:color .25s}
 .nl a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:100% 50%;transition:transform .45s var(--ease)}
 .nl a:hover,.nl a[aria-current]{color:var(--ink)}
@@ -99,8 +99,9 @@ h2{font-size:clamp(2rem,3.6vw,3.2rem)}
 .burger span{width:22px;height:1.5px;background:var(--ink)}
 .mm{position:fixed;inset:0;z-index:80;background:#0B0D11;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:0 var(--gut);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
 .mm.open{opacity:1;visibility:visible}
-.mm a{font-family:var(--dis);font-weight:700;font-size:clamp(2rem,9vw,3rem);letter-spacing:-.035em;padding:6px 0;color:var(--ink)}
+.mm a{font-family:var(--dis);font-weight:700;font-size:clamp(1.7rem,min(8.4vw,6.2svh),3rem);letter-spacing:-.035em;padding:6px 0;color:var(--ink)}
 .mm a.cta{color:var(--blue)}
+.mm a[aria-current]{color:var(--mut)}
 .mm-x{position:absolute;right:calc(var(--gut) - 10px);top:15px;width:46px;height:46px;font-size:1.2rem}
 
 /* HERO: sidebar of project cards + live laptop */
@@ -457,11 +458,13 @@ footer{border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
   <nav class="wrap nav-in" aria-label="Main">
     <a class="logo" href="index.html" aria-label="Novo Web Build, home"><img src="android-chrome-512x512.png" alt="" width="32" height="32">Novo Web Build</a>
     <ul class="nl">
+      <li><a href="index.html">Home</a></li>
       <li><a href="portfolio.html">Work</a></li>
       <li><a href="services.html" aria-current="page">Services</a></li>
       <li><a href="maintenance.html">Maintenance</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="blog.html">Blog</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
     </ul>
     <div class="nav-r">
       <div class="lang" aria-label="Language"><span aria-current="true">EN</span><i>/</i><a href="services-gr.html" lang="el" hreflang="el">GR</a></div>
@@ -472,11 +475,13 @@ footer{border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
 </div>
 <div class="mm" id="mm" aria-hidden="true">
   <button class="mm-x" id="mmx" aria-label="Close menu">✕</button>
+  <a href="index.html">Home</a>
   <a href="portfolio.html">Work</a>
-  <a href="services.html">Services</a>
+  <a href="services.html" aria-current="page">Services</a>
   <a href="maintenance.html">Maintenance</a>
   <a href="about.html">About</a>
   <a href="blog.html">Blog</a>
+  <a href="index.html#contact">Contact</a>
   <a href="index.html#contact" class="cta">Start a project</a>
 </div>
 
