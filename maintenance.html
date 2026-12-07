@@ -334,6 +334,17 @@ footer{border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
 .fcols ul{list-style:none;display:grid;gap:10px;font-size:.94rem}
 .fcols ul a{color:var(--ink2);transition:color .25s}
 .fcols ul a:hover{color:var(--ink)}
+.bbapp{display:flex;align-items:center;gap:16px;max-width:520px;margin-top:clamp(34px,4vw,52px);padding:12px 18px 12px 12px;border:1px solid var(--line);border-radius:16px;transition:border-color .3s,background .3s}
+.bbapp:hover{border-color:rgba(224,168,78,.6);background:rgba(224,168,78,.06)}
+.bbi{flex:0 0 56px;height:56px;display:grid;place-items:center;border-radius:14px;background:#101714;border:1px solid rgba(255,255,255,.08)}
+.bbi svg{width:44px;height:44px;transition:transform .6s var(--ease)}
+.bbapp:hover .bbi svg{transform:rotate(-8deg)}
+.bbt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3}
+.bbt small{font-size:.74rem;color:var(--mut)}
+.bbt b{font-family:var(--dis);font-weight:700;font-size:1.02rem;letter-spacing:-.02em;color:var(--ink)}
+.bbt span{font-size:.86rem;color:var(--ink2)}
+.bbg{flex:0 0 auto;font-size:.84rem;font-weight:500;padding:8px 14px;border-radius:100px;background:#E0A84E;color:#111}
+@media(max-width:560px){.bbg{display:none}}
 .fbot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-block:22px;border-top:1px solid var(--line);font-size:.82rem;color:var(--mut);margin-top:clamp(40px,5vw,70px)}
 
 .rv{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
@@ -382,6 +393,7 @@ footer{border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
 .phero .lead{margin-top:24px;font-size:clamp(1rem,1.25vw,1.14rem);line-height:1.65;color:var(--ink2);max-width:58ch}
 .sec.first{padding-top:0}
 .phero.big h1{font-size:clamp(4rem,15vw,13rem);letter-spacing:-.06em;line-height:.9}
+.phero h1 .hk{display:block;font-family:var(--txt);font-weight:500;font-size:.86rem;line-height:1.4;letter-spacing:0;word-spacing:normal;color:var(--mut);margin-bottom:18px}
 .phero.big{padding-bottom:clamp(36px,5vw,64px)}
 .prose p{font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.6;color:var(--ink);max-width:60ch}
 .prose p+p{margin-top:1.1em;color:var(--ink2)}
@@ -485,7 +497,7 @@ footer{border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
 </div>
 
 <main>
-<header class="phero wrap"><h1><span class="ln"><span>Choose your plan</span></span></h1><p class="lead fade">Keep your website always updated, secure and in top condition. No technical worries on your end.</p></header>
+<header class="phero wrap"><h1><span class="hk">Website maintenance plans</span><span class="ln"><span>Choose your plan</span></span></h1><p class="lead fade">Keep your website always updated, secure and in top condition. No technical worries on your end.</p></header>
 <section class="sec first wrap"><div class="plans"><article class="plan rv"><div class="tier"><span>Simple</span></div><div class="price">€30</div><div class="per">per month, automatic billing</div><h3>Basic maintenance</h3><p class="pd">For businesses that want peace of mind knowing their website is running smoothly.</p><ul><li>Monthly maintenance and checks</li><li>Uptime monitoring</li><li>Security checks</li><li>Technical updates</li><li>Monthly status report</li></ul><div class="pp"><div id="paypal-button-container-P-61D97880FR2200742NH4LVAY"></div></div></article><article class="plan rv"><div class="tier"><span>Standard</span></div><div class="price">€50</div><div class="per">per month, automatic billing</div><h3>Maintenance and updates</h3><p class="pd">For businesses that want to keep their content fresh without doing it themselves.</p><ul><li>Everything in Simple</li><li>2 content updates per month</li><li>Text and image changes</li><li>Priority support</li></ul><div class="pp"><div id="paypal-button-container-P-18W292058L548333MNH4L2NY"></div></div></article><article class="plan rv pop"><div class="tier"><span>Growth</span><em>Most popular</em></div><div class="price">€100</div><div class="per">per month, automatic billing</div><h3>Growth and SEO</h3><p class="pd">For businesses that want to grow online and rank higher in Google search results.</p><ul><li>Everything in Standard</li><li>Monthly SEO optimisation</li><li>Content additions on request</li><li>Monthly traffic report</li><li>Growth advice</li></ul><div class="pp"><div id="paypal-button-container-P-7FF38746N2761615LNH4L3XA"></div></div></article><article class="plan rv"><div class="tier"><span>Premium</span></div><div class="price">€140</div><div class="per">per month, automatic billing</div><h3>Unlimited support</h3><p class="pd">For businesses that want a reliable partner for every website need they have.</p><ul><li>Everything in Growth</li><li>Unlimited changes</li><li>Priority on all requests</li><li>Direct WhatsApp communication</li><li>Monthly strategy and suggestions</li></ul><div class="pp"><div id="paypal-button-container-P-70L54018MN901701NNH4L4JI"></div></div></article><article class="plan wide rv"><div><div class="tier"><span>QR Menu</span></div><div class="price">€15</div><div class="per">per month, automatic billing</div></div>
 <div><h3 style="margin-top:0">Digital QR menu for restaurants and cafés</h3><p class="pd">A mobile-friendly digital menu your customers open by scanning a QR code. Always up to date, no reprinting, no hassle.</p><ul style="margin-top:18px"><li>Custom digital menu, mobile-optimised</li><li>1 menu update per month</li><li>Hosting and QR code included</li><li>Ongoing support</li></ul></div>
 <div class="pp"><div id="paypal-button-container-P-1WT03411RD354604TNIXLR2I"></div></div></article></div>
@@ -501,6 +513,7 @@ footer{border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
       <div><h4>Services</h4><ul><li><a href="services.html">Websites</a></li><li><a href="services.html">Landing pages</a></li><li><a href="services.html">QR menus</a></li><li><a href="maintenance.html">Maintenance</a></li><li><a href="https://audit.novowebbuild.com" target="_blank" rel="noopener">Free site audit</a></li></ul></div>
       <div><h4>Contact</h4><ul><li><a href="https://wa.me/306940144755" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="mailto:novowebbuild@gmail.com">Email</a></li><li><a href="https://instagram.com/novowebbuild" target="_blank" rel="noopener">Instagram</a></li><li><a href="maintenance-gr.html" lang="el">Ελληνικά</a></li></ul></div>
     </div>
+    <a class="bbapp" href="https://mybarbible.com/" target="_blank" rel="noopener"><span class="bbi"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="bbc"><path d="M10 17Q21 10 32 17.5Q43 10 54 17Q52.5 32 32 35Q11.5 32 10 17Z"/></clipPath></defs><g clip-path="url(#bbc)" stroke="#E0A84E" stroke-width="1.7"><path d="M8 23.5H56M8 26.8H56M8 30.1H56M8 33.4H56"/></g><path d="M16 20.5Q24 17.4 31 21M33 21Q40 17.4 48 20.5" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.1" stroke-linecap="round"/><path d="M10 17Q21 10 32 17.5Q43 10 54 17Q52.5 32 32 35Q11.5 32 10 17Z" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linejoin="round"/><path d="M32 35V50M22.5 52.5Q32 49.4 41.5 52.5" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linecap="round"/><path d="M35.5 18.6Q42.6 28 39.6 38.5L41.8 44.8 38.6 42.6 36.2 45.2Q38.4 31 33.4 19.6Z" fill="#C43C2C"/></svg></span><span class="bbt"><small>Also from our studio</small><b>My Bar Bible</b><span>1,600+ cocktail recipes, on web and phone.</span></span><span class="bbg">Get the app ↗</span></a>
     <div class="fbot"><span>© <span id="yr">2026</span> Novo Web Build, Thessaloniki, Greece</span></div>
   </div>
 </footer>

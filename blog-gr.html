@@ -335,6 +335,17 @@ footer{border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
 .fcols ul{list-style:none;display:grid;gap:10px;font-size:.94rem}
 .fcols ul a{color:var(--ink2);transition:color .25s}
 .fcols ul a:hover{color:var(--ink)}
+.bbapp{display:flex;align-items:center;gap:16px;max-width:520px;margin-top:clamp(34px,4vw,52px);padding:12px 18px 12px 12px;border:1px solid var(--line);border-radius:16px;transition:border-color .3s,background .3s}
+.bbapp:hover{border-color:rgba(224,168,78,.6);background:rgba(224,168,78,.06)}
+.bbi{flex:0 0 56px;height:56px;display:grid;place-items:center;border-radius:14px;background:#101714;border:1px solid rgba(255,255,255,.08)}
+.bbi svg{width:44px;height:44px;transition:transform .6s var(--ease)}
+.bbapp:hover .bbi svg{transform:rotate(-8deg)}
+.bbt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3}
+.bbt small{font-size:.74rem;color:var(--mut)}
+.bbt b{font-family:var(--dis);font-weight:700;font-size:1.02rem;letter-spacing:-.02em;color:var(--ink)}
+.bbt span{font-size:.86rem;color:var(--ink2)}
+.bbg{flex:0 0 auto;font-size:.84rem;font-weight:500;padding:8px 14px;border-radius:100px;background:#E0A84E;color:#111}
+@media(max-width:560px){.bbg{display:none}}
 .fbot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-block:22px;border-top:1px solid var(--line);font-size:.82rem;color:var(--mut);margin-top:clamp(40px,5vw,70px)}
 
 .rv{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
@@ -383,6 +394,7 @@ footer{border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
 .phero .lead{margin-top:24px;font-size:clamp(1rem,1.25vw,1.14rem);line-height:1.65;color:var(--ink2);max-width:58ch}
 .sec.first{padding-top:0}
 .phero.big h1{font-size:clamp(4rem,15vw,13rem);letter-spacing:-.06em;line-height:.9}
+.phero h1 .hk{display:block;font-family:var(--txt);font-weight:500;font-size:.86rem;line-height:1.4;letter-spacing:0;word-spacing:normal;color:var(--mut);margin-bottom:18px}
 .phero.big{padding-bottom:clamp(36px,5vw,64px)}
 .prose p{font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.6;color:var(--ink);max-width:60ch}
 .prose p+p{margin-top:1.1em;color:var(--ink2)}
@@ -486,7 +498,7 @@ footer{border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
 </div>
 
 <main>
-<header class="phero wrap"><h1><span class="ln"><span>Συμβουλές, νέα και έμπνευση</span></span></h1><p class="lead fade">Άρθρα για web design, ψηφιακό marketing και ό,τι χρειάζεσαι για να αναπτύξεις την επιχείρησή σου online.</p></header>
+<header class="phero wrap"><h1><span class="hk">Blog για web design και SEO</span><span class="ln"><span>Συμβουλές, νέα και έμπνευση</span></span></h1><p class="lead fade">Άρθρα για web design, ψηφιακό marketing και ό,τι χρειάζεσαι για να αναπτύξεις την επιχείρησή σου online.</p></header>
 <section class="sec first wrap"><div class="posts"><a class="post rv" href="blog-instagram-is-not-a-website.html"><time datetime="2026-05-12">12 Μαΐ 2026</time><h2>Το Instagram δεν είναι ιστοσελίδα</h2><span class="cat">Social Media</span></a><a class="post rv" href="blog-how-much-does-a-website-cost.html"><time datetime="2026-05-10">10 Μαΐ 2026</time><h2>Πόσο κοστίζει μια ιστοσελίδα;</h2><span class="cat">Web Design</span></a><a class="post rv" href="blog-does-my-business-need-google-maps.html"><time datetime="2026-05-08">8 Μαΐ 2026</time><h2>Χρειάζεσαι Google Maps;</h2><span class="cat">Local SEO</span></a><a class="post rv" href="blog-digital-invitations-vs-paper.html"><time datetime="2026-05-05">5 Μαΐ 2026</time><h2>Τα ψηφιακά προσκλητήρια κερδίζουν</h2><span class="cat">E-Προσκλήσεις</span></a><a class="post rv" href="blog-cheap-vs-good-website.html"><time datetime="2026-04-28">28 Απρ 2026</time><h2>Φθηνή ή αποδοτική ιστοσελίδα;</h2><span class="cat">Web Design</span></a><a class="post rv" href="blog-google-seo-free-traffic.html"><time datetime="2026-04-15">15 Απρ 2026</time><h2>Πελάτες από το Google, δωρεάν</h2><span class="cat">SEO</span></a><a class="post rv" href="blog-qr-menu-cafe-2025.html"><time datetime="2026-02-12">12 Φεβ 2026</time><h2>Γιατί QR menu στο καφέ σου</h2><span class="cat">Επιχειρήσεις</span></a><a class="post rv" href="blog-colour-psychology-web-design.html"><time datetime="2026-02-05">5 Φεβ 2026</time><h2>Η ψυχολογία των χρωμάτων</h2><span class="cat">Design</span></a><a class="post rv" href="blog-what-is-seo-small-business.html"><time datetime="2026-01-28">28 Ιαν 2026</time><h2>Τι είναι το SEO;</h2><span class="cat">SEO</span></a><a class="post rv" href="blog-static-vs-dynamic-website.html"><time datetime="2026-01-20">20 Ιαν 2026</time><h2>Στατική ή δυναμική ιστοσελίδα;</h2><span class="cat">Επιχειρήσεις</span></a><a class="post rv" href="blog-perfect-website-brief.html"><time datetime="2026-01-12">12 Ιαν 2026</time><h2>Το τέλειο website brief</h2><span class="cat">Συμβουλές</span></a><a class="post rv" href="blog-5-reasons-business-website.html"><time datetime="2026-01-05">5 Ιαν 2026</time><h2>5 λόγοι να αποκτήσεις ιστοσελίδα</h2><span class="cat">Web Design</span></a></div></section>
 <section class="sec light cta"><div class="wrap rv"><h2>Έχεις ένα project;<br>Ας μιλήσουμε.</h2><a class="btn" href="index-gr.html#contact">Ξεκίνα ένα project <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a></div></section>
 </main>
@@ -499,6 +511,7 @@ footer{border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
       <div><h4>Υπηρεσίες</h4><ul><li><a href="services-gr.html">Ιστοσελίδες</a></li><li><a href="services-gr.html">Landing pages</a></li><li><a href="services-gr.html">QR menus</a></li><li><a href="maintenance-gr.html">Συντήρηση</a></li><li><a href="https://audit.novowebbuild.com" target="_blank" rel="noopener">Δωρεάν έλεγχος</a></li></ul></div>
       <div><h4>Επικοινωνία</h4><ul><li><a href="https://wa.me/306940144755" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="mailto:novowebbuild@gmail.com">Email</a></li><li><a href="https://instagram.com/novowebbuild" target="_blank" rel="noopener">Instagram</a></li><li><a href="blog.html" lang="en">English</a></li></ul></div>
     </div>
+    <a class="bbapp" href="https://mybarbible.com/" target="_blank" rel="noopener"><span class="bbi"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="bbc"><path d="M10 17Q21 10 32 17.5Q43 10 54 17Q52.5 32 32 35Q11.5 32 10 17Z"/></clipPath></defs><g clip-path="url(#bbc)" stroke="#E0A84E" stroke-width="1.7"><path d="M8 23.5H56M8 26.8H56M8 30.1H56M8 33.4H56"/></g><path d="M16 20.5Q24 17.4 31 21M33 21Q40 17.4 48 20.5" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.1" stroke-linecap="round"/><path d="M10 17Q21 10 32 17.5Q43 10 54 17Q52.5 32 32 35Q11.5 32 10 17Z" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linejoin="round"/><path d="M32 35V50M22.5 52.5Q32 49.4 41.5 52.5" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linecap="round"/><path d="M35.5 18.6Q42.6 28 39.6 38.5L41.8 44.8 38.6 42.6 36.2 45.2Q38.4 31 33.4 19.6Z" fill="#C43C2C"/></svg></span><span class="bbt"><small>Από το studio μας</small><b>My Bar Bible</b><span>1.600+ συνταγές cocktails, σε web και κινητό.</span></span><span class="bbg">Κατέβασε την εφαρμογή ↗</span></a>
     <div class="fbot"><span>© <span id="yr">2026</span> Novo Web Build, Θεσσαλονίκη, Ελλάδα</span></div>
   </div>
 </footer>
