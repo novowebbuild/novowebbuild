@@ -249,6 +249,21 @@ h2{font-size:clamp(2rem,3.6vw,3.2rem)}
 
 /* SERVICES as a feed of cards */
 .feed{--bg:#FFFFFF;--panel:#F2F2F0;--panel2:#E9E9E6;--ink:#0E1116;--ink2:#6B7079;--mut:#8A8F98;--line:rgba(14,17,22,.1);background:var(--bg);color:var(--ink);padding:0 12px clamp(40px,6vw,84px)}
+.peek{position:absolute;bottom:100%;width:44px;height:46px;overflow:hidden;pointer-events:none;z-index:3}
+.peek svg{display:block;width:44px;height:46px;overflow:visible;transform:translateY(104%)}
+.peek path,.peek line{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.peek .k{stroke:#0E1116;stroke-width:2.85}.peek circle.k{fill:#0E1116;stroke:none}
+.peek .u{stroke:rgba(255,255,255,.92);stroke-width:5.9}.peek circle.u{fill:rgba(255,255,255,.92)}
+.peek.inv .k{stroke:#F4F5F7}.peek.inv circle.k{fill:#F4F5F7}.peek.inv .u{stroke:rgba(11,13,18,.9)}.peek.inv circle.u{fill:rgba(11,13,18,.9)}
+.peek .arm{transform-box:view-box;transform-origin:22px 25px}
+.peek.go svg{animation:peekb 4.2s cubic-bezier(.3,.9,.3,1) both}
+.peek.go .arm{animation:peeka 4.2s ease-in-out both}
+@keyframes peekb{0%{transform:translateY(104%)}9%,27%{transform:translateY(63%)}36%{transform:translateY(-3%)}40%,86%{transform:translateY(0)}100%{transform:translateY(104%)}}
+@keyframes peeka{0%,40%{transform:rotate(0)}48%{transform:rotate(-116deg)}54%{transform:rotate(-90deg)}60%{transform:rotate(-116deg)}66%{transform:rotate(-90deg)}72%{transform:rotate(-116deg)}82%,100%{transform:rotate(0)}}
+.feed{position:relative}.feed>.peek{bottom:0;right:16%}
+.cf{position:relative}.cf>.peek{right:11%}
+@media(max-width:700px){.peek{transform:scale(.82);transform-origin:50% 100%}.feed>.peek{right:12%}}
+@media(prefers-reduced-motion:reduce){.peek{display:none}}
 .fwall{display:flex;gap:10px;align-items:stretch}
 .fcol{flex:1 1 0;min-width:0;display:flex;flex-direction:column}
 .fcol>.fcard:last-child{flex:1 0 auto;display:flex;flex-direction:column;margin-bottom:0}
