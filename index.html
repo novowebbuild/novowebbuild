@@ -92,6 +92,11 @@ h2{font-size:clamp(2rem,3.6vw,3.2rem)}
 .nl a:hover,.nl a[aria-current]{color:var(--ink)}
 .nl a:hover::after{transform:scaleX(1);transform-origin:0 50%}
 .nav-r{display:flex;align-items:center;gap:18px}
+.nbb{flex:0 0 32px;width:32px;height:32px;display:grid;place-items:center;border-radius:9px;background:#101714;border:1px solid rgba(255,255,255,.1);opacity:.9;transition:opacity .25s,transform .4s var(--ease)}
+.nbb svg{width:24px;height:24px}.nbb:hover{opacity:1;transform:rotate(-8deg)}
+.mm a.mm-bb{display:flex;align-items:center;gap:12px;margin-top:22px;font-family:var(--txt);font-size:.95rem;font-weight:500;letter-spacing:0;color:var(--mut)}
+.mm a.mm-bb svg{width:34px;height:34px;padding:5px;border-radius:9px;background:#101714;border:1px solid rgba(255,255,255,.1)}
+@media(max-width:560px){.nbb{display:none}}
 .lang{display:flex;gap:8px;font-size:.78rem;font-weight:500;letter-spacing:.06em;color:var(--mut)}
 .lang span{color:var(--ink)}
 .lang a:hover{color:var(--ink)}
@@ -418,6 +423,7 @@ footer{border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="nav-r">
+      <a class="nbb" href="https://mybarbible.com/" target="_blank" rel="noopener" aria-label="My Bar Bible" title="My Bar Bible"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="bbn"><path d="M10 17Q21 10 32 17.5Q43 10 54 17Q52.5 32 32 35Q11.5 32 10 17Z"/></clipPath></defs><g clip-path="url(#bbn)" stroke="#E0A84E" stroke-width="1.7"><path d="M8 23.5H56M8 26.8H56M8 30.1H56M8 33.4H56"/></g><path d="M16 20.5Q24 17.4 31 21M33 21Q40 17.4 48 20.5" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.1" stroke-linecap="round"/><path d="M10 17Q21 10 32 17.5Q43 10 54 17Q52.5 32 32 35Q11.5 32 10 17Z" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linejoin="round"/><path d="M32 35V50M22.5 52.5Q32 49.4 41.5 52.5" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linecap="round"/><path d="M35.5 18.6Q42.6 28 39.6 38.5L41.8 44.8 38.6 42.6 36.2 45.2Q38.4 31 33.4 19.6Z" fill="#C43C2C"/></svg></a>
       <div class="lang" aria-label="Language"><span aria-current="true">EN</span><i>/</i><a href="index-gr.html" lang="el" hreflang="el">GR</a></div>
       <a class="ncta" href="#contact">Start a project</a>
       <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
@@ -434,6 +440,7 @@ footer{border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
   <a href="blog.html">Blog</a>
   <a href="#contact">Contact</a>
   <a href="#contact" class="cta">Start a project</a>
+  <a class="mm-bb" href="https://mybarbible.com/" target="_blank" rel="noopener" aria-label="My Bar Bible" title="My Bar Bible"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="bbm"><path d="M10 17Q21 10 32 17.5Q43 10 54 17Q52.5 32 32 35Q11.5 32 10 17Z"/></clipPath></defs><g clip-path="url(#bbm)" stroke="#E0A84E" stroke-width="1.7"><path d="M8 23.5H56M8 26.8H56M8 30.1H56M8 33.4H56"/></g><path d="M16 20.5Q24 17.4 31 21M33 21Q40 17.4 48 20.5" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.1" stroke-linecap="round"/><path d="M10 17Q21 10 32 17.5Q43 10 54 17Q52.5 32 32 35Q11.5 32 10 17Z" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linejoin="round"/><path d="M32 35V50M22.5 52.5Q32 49.4 41.5 52.5" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linecap="round"/><path d="M35.5 18.6Q42.6 28 39.6 38.5L41.8 44.8 38.6 42.6 36.2 45.2Q38.4 31 33.4 19.6Z" fill="#C43C2C"/></svg><span>My Bar Bible ↗</span></a>
 </div>
 
 <main>
